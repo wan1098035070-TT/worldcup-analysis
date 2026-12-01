@@ -1,5 +1,5 @@
 globalThis.KnockoutSchedule = {
-  "updatedAt": "2026-11-30T08:20:34.875155+00:00",
+  "updatedAt": "2026-12-01T16:03:53.181593+00:00",
   "source": "World Football Elo fixtures.tsv",
   "matches": []
 };
