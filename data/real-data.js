@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-01T16:03:53.181593+00:00",
+  "updatedAt": "2026-12-02T21:37:49.171528+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
@@ -431,7 +431,7 @@ globalThis.RealMatchData = {
     "伊拉克": {
       "code": "IQ",
       "eloRank": 74,
-      "elo": 1539,
+      "elo": 1538,
       "recent": {
         "matches": 5,
         "gf": 1.0,
@@ -961,7 +961,7 @@ globalThis.RealMatchData = {
     "IQ": {
       "code": "IQ",
       "eloRank": 74,
-      "elo": 1539,
+      "elo": 1538,
       "recent": {
         "matches": 5,
         "gf": 1.0,
@@ -1256,7 +1256,7 @@ globalThis.RealMatchData = {
         "homeRank": 28,
         "awayRank": 74,
         "homeElo": 1772,
-        "awayElo": 1539,
+        "awayElo": 1538,
         "homeWinExpectation": 0.79
       },
       "source": "World Football Elo fixtures.tsv"
@@ -1440,7 +1440,7 @@ globalThis.RealMatchData = {
         "homeRank": 28,
         "awayRank": 74,
         "homeElo": 1772,
-        "awayElo": 1539,
+        "awayElo": 1538,
         "homeWinExpectation": 0.79
       },
       "source": "World Football Elo fixtures.tsv"
