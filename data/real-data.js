@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-02T21:37:49.171528+00:00",
+  "updatedAt": "2026-12-04T01:04:38.908374+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
@@ -277,7 +277,7 @@ globalThis.RealMatchData = {
     "澳大利亚": {
       "code": "AU",
       "eloRank": 28,
-      "elo": 1772,
+      "elo": 1773,
       "recent": {
         "matches": 4,
         "gf": 1.5,
@@ -431,7 +431,7 @@ globalThis.RealMatchData = {
     "伊拉克": {
       "code": "IQ",
       "eloRank": 74,
-      "elo": 1538,
+      "elo": 1539,
       "recent": {
         "matches": 5,
         "gf": 1.0,
@@ -453,7 +453,7 @@ globalThis.RealMatchData = {
     "南非": {
       "code": "ZA",
       "eloRank": 64,
-      "elo": 1593,
+      "elo": 1592,
       "recent": {
         "matches": 5,
         "gf": 2.4,
@@ -807,7 +807,7 @@ globalThis.RealMatchData = {
     "AU": {
       "code": "AU",
       "eloRank": 28,
-      "elo": 1772,
+      "elo": 1773,
       "recent": {
         "matches": 4,
         "gf": 1.5,
@@ -961,7 +961,7 @@ globalThis.RealMatchData = {
     "IQ": {
       "code": "IQ",
       "eloRank": 74,
-      "elo": 1538,
+      "elo": 1539,
       "recent": {
         "matches": 5,
         "gf": 1.0,
@@ -983,7 +983,7 @@ globalThis.RealMatchData = {
     "ZA": {
       "code": "ZA",
       "eloRank": 64,
-      "elo": 1593,
+      "elo": 1592,
       "recent": {
         "matches": 5,
         "gf": 2.4,
@@ -1255,8 +1255,8 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 28,
         "awayRank": 74,
-        "homeElo": 1772,
-        "awayElo": 1538,
+        "homeElo": 1773,
+        "awayElo": 1539,
         "homeWinExpectation": 0.79
       },
       "source": "World Football Elo fixtures.tsv"
@@ -1439,8 +1439,8 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 28,
         "awayRank": 74,
-        "homeElo": 1772,
-        "awayElo": 1538,
+        "homeElo": 1773,
+        "awayElo": 1539,
         "homeWinExpectation": 0.79
       },
       "source": "World Football Elo fixtures.tsv"
