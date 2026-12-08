@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-07T08:09:02.992165+00:00",
+  "updatedAt": "2026-12-08T10:55:09.771160+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
@@ -1235,6 +1235,58 @@ globalThis.RealMatchData = {
       },
       "source": "World Football Elo fixtures.tsv"
     },
+    "苏格兰:瑞士": {
+      "eloFixture": {
+        "date": "2027-06-11",
+        "tournament": "EQ",
+        "host": "SQ",
+        "homeRank": 40,
+        "awayRank": 9,
+        "homeElo": 1715,
+        "awayElo": 1976,
+        "homeWinExpectation": 0.28
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
+    "克罗地亚:奥地利": {
+      "eloFixture": {
+        "date": "2027-09-27",
+        "tournament": "EQ",
+        "host": "HR",
+        "homeRank": 18,
+        "awayRank": 22,
+        "homeElo": 1858,
+        "awayElo": 1838,
+        "homeWinExpectation": 0.67
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
+    "瑞士:苏格兰": {
+      "eloFixture": {
+        "date": "2027-10-03",
+        "tournament": "EQ",
+        "host": "CH",
+        "homeRank": 9,
+        "awayRank": 40,
+        "homeElo": 1976,
+        "awayElo": 1715,
+        "homeWinExpectation": 0.89
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
+    "奥地利:克罗地亚": {
+      "eloFixture": {
+        "date": "2027-10-04",
+        "tournament": "EQ",
+        "host": "AT",
+        "homeRank": 22,
+        "awayRank": 18,
+        "homeElo": 1838,
+        "awayElo": 1858,
+        "homeWinExpectation": 0.61
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
     "乌兹别克斯坦:约旦": {
       "eloFixture": {
         "date": "2027-12-24",
@@ -1416,6 +1468,58 @@ globalThis.RealMatchData = {
         "homeElo": 2005,
         "awayElo": 1953,
         "homeWinExpectation": 0.71
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
+    "SQ:CH": {
+      "eloFixture": {
+        "date": "2027-06-11",
+        "tournament": "EQ",
+        "host": "SQ",
+        "homeRank": 40,
+        "awayRank": 9,
+        "homeElo": 1715,
+        "awayElo": 1976,
+        "homeWinExpectation": 0.28
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
+    "HR:AT": {
+      "eloFixture": {
+        "date": "2027-09-27",
+        "tournament": "EQ",
+        "host": "HR",
+        "homeRank": 18,
+        "awayRank": 22,
+        "homeElo": 1858,
+        "awayElo": 1838,
+        "homeWinExpectation": 0.67
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
+    "CH:SQ": {
+      "eloFixture": {
+        "date": "2027-10-03",
+        "tournament": "EQ",
+        "host": "CH",
+        "homeRank": 9,
+        "awayRank": 40,
+        "homeElo": 1976,
+        "awayElo": 1715,
+        "homeWinExpectation": 0.89
+      },
+      "source": "World Football Elo fixtures.tsv"
+    },
+    "AT:HR": {
+      "eloFixture": {
+        "date": "2027-10-04",
+        "tournament": "EQ",
+        "host": "AT",
+        "homeRank": 22,
+        "awayRank": 18,
+        "homeElo": 1838,
+        "awayElo": 1858,
+        "homeWinExpectation": 0.61
       },
       "source": "World Football Elo fixtures.tsv"
     },
