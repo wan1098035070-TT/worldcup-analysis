@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-09T11:20:01.047359+00:00",
+  "updatedAt": "2026-12-10T14:26:54.513065+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
@@ -277,7 +277,7 @@ globalThis.RealMatchData = {
     "澳大利亚": {
       "code": "AU",
       "eloRank": 28,
-      "elo": 1773,
+      "elo": 1772,
       "recent": {
         "matches": 4,
         "gf": 1.5,
@@ -442,7 +442,7 @@ globalThis.RealMatchData = {
     "乌兹别克斯坦": {
       "code": "UZ",
       "eloRank": 57,
-      "elo": 1646,
+      "elo": 1645,
       "recent": {
         "matches": 5,
         "gf": 2.2,
@@ -453,7 +453,7 @@ globalThis.RealMatchData = {
     "南非": {
       "code": "ZA",
       "eloRank": 64,
-      "elo": 1592,
+      "elo": 1593,
       "recent": {
         "matches": 5,
         "gf": 2.4,
@@ -474,12 +474,12 @@ globalThis.RealMatchData = {
     },
     "巴拿马": {
       "code": "PA",
-      "eloRank": 51,
-      "elo": 1661,
+      "eloRank": 55,
+      "elo": 1649,
       "recent": {
-        "matches": 5,
-        "gf": 1.0,
-        "ga": 0.6,
+        "matches": 6,
+        "gf": 0.83,
+        "ga": 1.17,
         "source": "World Football Elo latest.tsv"
       }
     },
@@ -807,7 +807,7 @@ globalThis.RealMatchData = {
     "AU": {
       "code": "AU",
       "eloRank": 28,
-      "elo": 1773,
+      "elo": 1772,
       "recent": {
         "matches": 4,
         "gf": 1.5,
@@ -972,7 +972,7 @@ globalThis.RealMatchData = {
     "UZ": {
       "code": "UZ",
       "eloRank": 57,
-      "elo": 1646,
+      "elo": 1645,
       "recent": {
         "matches": 5,
         "gf": 2.2,
@@ -983,7 +983,7 @@ globalThis.RealMatchData = {
     "ZA": {
       "code": "ZA",
       "eloRank": 64,
-      "elo": 1592,
+      "elo": 1593,
       "recent": {
         "matches": 5,
         "gf": 2.4,
@@ -1004,12 +1004,12 @@ globalThis.RealMatchData = {
     },
     "PA": {
       "code": "PA",
-      "eloRank": 51,
-      "elo": 1661,
+      "eloRank": 55,
+      "elo": 1649,
       "recent": {
-        "matches": 5,
-        "gf": 1.0,
-        "ga": 0.6,
+        "matches": 6,
+        "gf": 0.83,
+        "ga": 1.17,
         "source": "World Football Elo latest.tsv"
       }
     },
@@ -1124,10 +1124,10 @@ globalThis.RealMatchData = {
         "tournament": "CNL",
         "host": "US",
         "homeRank": 29,
-        "awayRank": 51,
+        "awayRank": 55,
         "homeElo": 1762,
-        "awayElo": 1661,
-        "homeWinExpectation": 0.64
+        "awayElo": 1649,
+        "homeWinExpectation": 0.66
       },
       "source": "World Football Elo fixtures.tsv"
     },
@@ -1294,7 +1294,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 57,
         "awayRank": 58,
-        "homeElo": 1646,
+        "homeElo": 1645,
         "awayElo": 1644,
         "homeWinExpectation": 0.5
       },
@@ -1307,7 +1307,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 28,
         "awayRank": 74,
-        "homeElo": 1773,
+        "homeElo": 1772,
         "awayElo": 1539,
         "homeWinExpectation": 0.79
       },
@@ -1360,10 +1360,10 @@ globalThis.RealMatchData = {
         "tournament": "CNL",
         "host": "US",
         "homeRank": 29,
-        "awayRank": 51,
+        "awayRank": 55,
         "homeElo": 1762,
-        "awayElo": 1661,
-        "homeWinExpectation": 0.64
+        "awayElo": 1649,
+        "homeWinExpectation": 0.66
       },
       "source": "World Football Elo fixtures.tsv"
     },
@@ -1530,7 +1530,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 57,
         "awayRank": 58,
-        "homeElo": 1646,
+        "homeElo": 1645,
         "awayElo": 1644,
         "homeWinExpectation": 0.5
       },
@@ -1543,7 +1543,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 28,
         "awayRank": 74,
-        "homeElo": 1773,
+        "homeElo": 1772,
         "awayElo": 1539,
         "homeWinExpectation": 0.79
       },
