@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-10T14:26:54.513065+00:00",
+  "updatedAt": "2026-12-11T15:04:08.465624+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
@@ -178,7 +178,7 @@ globalThis.RealMatchData = {
     "墨西哥": {
       "code": "MX",
       "eloRank": 21,
-      "elo": 1841,
+      "elo": 1842,
       "recent": {
         "matches": 6,
         "gf": 0.83,
@@ -332,7 +332,7 @@ globalThis.RealMatchData = {
     "挪威": {
       "code": "NO",
       "eloRank": 12,
-      "elo": 1935,
+      "elo": 1934,
       "recent": {
         "matches": 6,
         "gf": 2.0,
@@ -442,7 +442,7 @@ globalThis.RealMatchData = {
     "乌兹别克斯坦": {
       "code": "UZ",
       "eloRank": 57,
-      "elo": 1645,
+      "elo": 1646,
       "recent": {
         "matches": 5,
         "gf": 2.2,
@@ -708,7 +708,7 @@ globalThis.RealMatchData = {
     "MX": {
       "code": "MX",
       "eloRank": 21,
-      "elo": 1841,
+      "elo": 1842,
       "recent": {
         "matches": 6,
         "gf": 0.83,
@@ -862,7 +862,7 @@ globalThis.RealMatchData = {
     "NO": {
       "code": "NO",
       "eloRank": 12,
-      "elo": 1935,
+      "elo": 1934,
       "recent": {
         "matches": 6,
         "gf": 2.0,
@@ -972,7 +972,7 @@ globalThis.RealMatchData = {
     "UZ": {
       "code": "UZ",
       "eloRank": 57,
-      "elo": 1645,
+      "elo": 1646,
       "recent": {
         "matches": 5,
         "gf": 2.2,
@@ -1139,7 +1139,7 @@ globalThis.RealMatchData = {
         "homeRank": 24,
         "awayRank": 21,
         "homeElo": 1810,
-        "awayElo": 1841,
+        "awayElo": 1842,
         "homeWinExpectation": 0.6
       },
       "source": "World Football Elo fixtures.tsv"
@@ -1164,7 +1164,7 @@ globalThis.RealMatchData = {
         "host": "NO",
         "homeRank": 12,
         "awayRank": 2,
-        "homeElo": 1935,
+        "homeElo": 1934,
         "awayElo": 2182,
         "homeWinExpectation": 0.3
       },
@@ -1217,7 +1217,7 @@ globalThis.RealMatchData = {
         "homeRank": 2,
         "awayRank": 12,
         "homeElo": 2182,
-        "awayElo": 1935,
+        "awayElo": 1934,
         "homeWinExpectation": 0.88
       },
       "source": "World Football Elo fixtures.tsv"
@@ -1294,7 +1294,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 57,
         "awayRank": 58,
-        "homeElo": 1645,
+        "homeElo": 1646,
         "awayElo": 1644,
         "homeWinExpectation": 0.5
       },
@@ -1375,7 +1375,7 @@ globalThis.RealMatchData = {
         "homeRank": 24,
         "awayRank": 21,
         "homeElo": 1810,
-        "awayElo": 1841,
+        "awayElo": 1842,
         "homeWinExpectation": 0.6
       },
       "source": "World Football Elo fixtures.tsv"
@@ -1400,7 +1400,7 @@ globalThis.RealMatchData = {
         "host": "NO",
         "homeRank": 12,
         "awayRank": 2,
-        "homeElo": 1935,
+        "homeElo": 1934,
         "awayElo": 2182,
         "homeWinExpectation": 0.3
       },
@@ -1453,7 +1453,7 @@ globalThis.RealMatchData = {
         "homeRank": 2,
         "awayRank": 12,
         "homeElo": 2182,
-        "awayElo": 1935,
+        "awayElo": 1934,
         "homeWinExpectation": 0.88
       },
       "source": "World Football Elo fixtures.tsv"
@@ -1530,7 +1530,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 57,
         "awayRank": 58,
-        "homeElo": 1645,
+        "homeElo": 1646,
         "awayElo": 1644,
         "homeWinExpectation": 0.5
       },
