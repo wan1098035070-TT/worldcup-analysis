@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-11T15:04:08.465624+00:00",
+  "updatedAt": "2026-12-12T14:46:53.427461+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
@@ -222,7 +222,7 @@ globalThis.RealMatchData = {
     "美国": {
       "code": "US",
       "eloRank": 24,
-      "elo": 1810,
+      "elo": 1811,
       "recent": {
         "matches": 6,
         "gf": 3.33,
@@ -277,7 +277,7 @@ globalThis.RealMatchData = {
     "澳大利亚": {
       "code": "AU",
       "eloRank": 28,
-      "elo": 1772,
+      "elo": 1773,
       "recent": {
         "matches": 4,
         "gf": 1.5,
@@ -442,7 +442,7 @@ globalThis.RealMatchData = {
     "乌兹别克斯坦": {
       "code": "UZ",
       "eloRank": 57,
-      "elo": 1646,
+      "elo": 1645,
       "recent": {
         "matches": 5,
         "gf": 2.2,
@@ -752,7 +752,7 @@ globalThis.RealMatchData = {
     "US": {
       "code": "US",
       "eloRank": 24,
-      "elo": 1810,
+      "elo": 1811,
       "recent": {
         "matches": 6,
         "gf": 3.33,
@@ -807,7 +807,7 @@ globalThis.RealMatchData = {
     "AU": {
       "code": "AU",
       "eloRank": 28,
-      "elo": 1772,
+      "elo": 1773,
       "recent": {
         "matches": 4,
         "gf": 1.5,
@@ -972,7 +972,7 @@ globalThis.RealMatchData = {
     "UZ": {
       "code": "UZ",
       "eloRank": 57,
-      "elo": 1646,
+      "elo": 1645,
       "recent": {
         "matches": 5,
         "gf": 2.2,
@@ -1138,7 +1138,7 @@ globalThis.RealMatchData = {
         "host": "US",
         "homeRank": 24,
         "awayRank": 21,
-        "homeElo": 1810,
+        "homeElo": 1811,
         "awayElo": 1842,
         "homeWinExpectation": 0.6
       },
@@ -1294,7 +1294,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 57,
         "awayRank": 58,
-        "homeElo": 1646,
+        "homeElo": 1645,
         "awayElo": 1644,
         "homeWinExpectation": 0.5
       },
@@ -1307,7 +1307,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 28,
         "awayRank": 74,
-        "homeElo": 1772,
+        "homeElo": 1773,
         "awayElo": 1539,
         "homeWinExpectation": 0.79
       },
@@ -1374,7 +1374,7 @@ globalThis.RealMatchData = {
         "host": "US",
         "homeRank": 24,
         "awayRank": 21,
-        "homeElo": 1810,
+        "homeElo": 1811,
         "awayElo": 1842,
         "homeWinExpectation": 0.6
       },
@@ -1530,7 +1530,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 57,
         "awayRank": 58,
-        "homeElo": 1646,
+        "homeElo": 1645,
         "awayElo": 1644,
         "homeWinExpectation": 0.5
       },
@@ -1543,7 +1543,7 @@ globalThis.RealMatchData = {
         "host": "SA",
         "homeRank": 28,
         "awayRank": 74,
-        "homeElo": 1772,
+        "homeElo": 1773,
         "awayElo": 1539,
         "homeWinExpectation": 0.79
       },
