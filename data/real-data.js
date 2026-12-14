@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-13T13:27:18.382127+00:00",
+  "updatedAt": "2026-12-14T14:03:15.183687+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
@@ -166,7 +166,7 @@ globalThis.RealMatchData = {
     },
     "塞内加尔": {
       "code": "SN",
-      "eloRank": 23,
+      "eloRank": 24,
       "elo": 1812,
       "recent": {
         "matches": 5,
@@ -221,12 +221,12 @@ globalThis.RealMatchData = {
     },
     "美国": {
       "code": "US",
-      "eloRank": 24,
-      "elo": 1811,
+      "eloRank": 23,
+      "elo": 1816,
       "recent": {
-        "matches": 6,
-        "gf": 3.33,
-        "ga": 0.5,
+        "matches": 7,
+        "gf": 3.43,
+        "ga": 0.43,
         "source": "World Football Elo latest.tsv"
       }
     },
@@ -696,7 +696,7 @@ globalThis.RealMatchData = {
     },
     "SN": {
       "code": "SN",
-      "eloRank": 23,
+      "eloRank": 24,
       "elo": 1812,
       "recent": {
         "matches": 5,
@@ -751,12 +751,12 @@ globalThis.RealMatchData = {
     },
     "US": {
       "code": "US",
-      "eloRank": 24,
-      "elo": 1811,
+      "eloRank": 23,
+      "elo": 1816,
       "recent": {
-        "matches": 6,
-        "gf": 3.33,
-        "ga": 0.5,
+        "matches": 7,
+        "gf": 3.43,
+        "ga": 0.43,
         "source": "World Football Elo latest.tsv"
       }
     },
@@ -1136,9 +1136,9 @@ globalThis.RealMatchData = {
         "date": "2027-03-25",
         "tournament": "CNL",
         "host": "US",
-        "homeRank": 24,
+        "homeRank": 23,
         "awayRank": 21,
-        "homeElo": 1811,
+        "homeElo": 1816,
         "awayElo": 1842,
         "homeWinExpectation": 0.6
       },
@@ -1372,9 +1372,9 @@ globalThis.RealMatchData = {
         "date": "2027-03-25",
         "tournament": "CNL",
         "host": "US",
-        "homeRank": 24,
+        "homeRank": 23,
         "awayRank": 21,
-        "homeElo": 1811,
+        "homeElo": 1816,
         "awayElo": 1842,
         "homeWinExpectation": 0.6
       },
