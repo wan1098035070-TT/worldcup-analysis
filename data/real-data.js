@@ -1,5 +1,5 @@
 globalThis.RealMatchData = {
-  "updatedAt": "2026-12-25T05:58:48.935445+00:00",
+  "updatedAt": "2026-12-26T05:52:08.767607+00:00",
   "sources": [
     {
       "name": "World Football Elo Ratings",
